@@ -1,0 +1,46 @@
+{
+  "name": "gymwebsite",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext js,jsx",
+    "server": "node server/index.js",
+    "server:dev": "nodemon server/index.js",
+    "db:test": "node server/db/testConnection.js",
+    "db:add-user": "node server/db/addUser.js",
+    "setup:db": "node server/db/setupDatabase.js",
+    "setup:roles": "node server/db/setupUserRoles.js",
+    "setup:slots": "node server/db/setupTrainerSlots.js",
+    "migrate:trainer-slots": "node server/db/migrateTrainerSlots.js",
+    "migrate:time-blocks": "node server/db/addTimeBlocksColumn.js",
+    "migrate:booking-mask": "node server/db/createBookingMaskTable.js",
+    "migrate:booking-mask-schema": "node server/db/migrateBookingMaskSchema.js",
+    "migrate:drop-cols": "node server/db/dropAvailabilityColumns.js",
+    "setup:trainer-availability": "node server/db/setupTrainerAvailability.js",
+    "migrate:bookings": "node server/db/createBookingsTable.js",
+    "setup:sample-availability": "node server/db/addSampleAvailability.js",
+    "migrate:package-status": "node server/db/addPackageStatus.js",
+    "migrate:currencies": "node server/db/createCurrenciesTable.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.17.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.16.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.1.0",
+    "eslint": "^8.50.0",
+    "eslint-plugin-react": "^7.33.0",
+    "nodemon": "^3.0.2",
+    "vite": "^5.0.0"
+  }
+}
